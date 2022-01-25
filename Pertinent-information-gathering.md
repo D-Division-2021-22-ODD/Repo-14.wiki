@@ -3,7 +3,7 @@
 |SI NO.|    Student Name  |  Student USN  |Roll NO.|Contact NO.|
 |------|------------------|---------------|--------|-----------|
 |1|Samarth ijantkar|01fe21bar052|460|+91 8050329939|
-|2|Jayant ar|01fe21bar001|400|+91 8310130636|
+|2|Jayant T.M|01fe21bar044|453|+91 8310130636|
 |3|Terance|01fe21bar002|401|+91 7676714393|
 |4|Anjali|01fe21bar003|402|+91 01010102020|
 
