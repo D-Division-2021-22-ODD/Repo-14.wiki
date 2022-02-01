@@ -10,8 +10,7 @@
 |6|can i get varities or design plans| yes design plan are avilable 
 
 # Function tree 
-![](https://i.ibb.co/b6gwzN8/Whats-App-Image-2022-01-27-at-9-57-00-PM.jpg)
-
+https://ibb.co/BN27djJ
 # morphological chart 
 |SI NO.|Sub-functions|Mean 1|Mean 2|Mean 3|Means 4|
 |------|-------------|------|------|------|-------|
