@@ -1,4 +1,4 @@
-##GENERATED CONCEPTS 
+GENERATED CONCEPTS 
 
 DESIGN 1 by Jayanth 
 ![https://i.ibb.co/TBqv5Zh/Whats-App-Image-2022-02-15-at-9-33-51-PM-2.jpg](https://i.ibb.co/TBqv5Zh/Whats-App-Image-2022-02-15-at-9-33-51-PM-2.jpg)
