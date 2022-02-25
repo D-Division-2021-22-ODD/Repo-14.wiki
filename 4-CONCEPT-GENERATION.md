@@ -21,3 +21,17 @@
 |2|working| DC motor ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5LN6_qT2RmH322HRSCdSID8k1of0_mwMaLQ&usqp=CAU](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5LN6_qT2RmH322HRSCdSID8k1of0_mwMaLQ&usqp=CAU)|blades ![https://i.ebayimg.com/images/g/OoQAAOSwqfVfLijT/s-l400.jpg](https://i.ebayimg.com/images/g/OoQAAOSwqfVfLijT/s-l400.jpg)|bushes ![https://www.johnsonfitness.com/Content/product_images/250/BPTCR.png](https://www.johnsonfitness.com/Content/product_images/250/BPTCR.png)|
 |3|End of work |switch button ![https://rukminim1.flixcart.com/image/416/416/k8t3jbk0/electronic-hobby-kit/z/k/h/small-mini-boat-on-off-rocker-switch-snap-in-2-pin-red-plastic-original-imafqpyvfchyzzak.jpeg?q=70](https://rukminim1.flixcart.com/image/416/416/k8t3jbk0/electronic-hobby-kit/z/k/h/small-mini-boat-on-off-rocker-switch-snap-in-2-pin-red-plastic-original-imafqpyvfchyzzak.jpeg?q=70)|
 |4|Other parts|container ![https://m.media-amazon.com/images/I/61k-SntybaL._SX425_.jpg](https://m.media-amazon.com/images/I/61k-SntybaL._SX425_.jpg)|ground grips![https://5.imimg.com/data5/TC/UI/MY-7304626/drill-jig-bush-250x250.jpg](https://5.imimg.com/data5/TC/UI/MY-7304626/drill-jig-bush-250x250.jpg) |rubber grips| acrylic sheet ![https://steagcsct.com/uploads/consumbaleimages/1579419047.jpg](https://steagcsct.com/uploads/consumbaleimages/1579419047.jpg) |
+
+
+## 4.4 Generated concepts 
+## 4.4.1 Design or concept by jayanth 
+![https://s10.gifyu.com/images/WhatsApp-Image-design-by-jayant.jpg](https://s10.gifyu.com/images/WhatsApp-Image-design-by-jayant.jpg)
+
+## 4.4.2 Design or concept by anjali
+![https://s10.gifyu.com/images/WhatsApp-Image-design-by-anjali.jpg](https://s10.gifyu.com/images/WhatsApp-Image-design-by-anjali.jpg)
+
+## 4.4.3 Design or concept by terance 
+![https://s10.gifyu.com/images/WhatsApp-Image-design-by-terance.jpg](https://s10.gifyu.com/images/WhatsApp-Image-design-by-terance.jpg)
+
+
+
