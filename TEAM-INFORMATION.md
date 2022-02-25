@@ -1,5 +1,5 @@
-# Pertinent information gathering
-## Team information
+
+# Team information
 |SI NO.|    Student Name  |  Student USN  |Roll NO.|Contact NO.|
 |------|------------------|---------------|--------|-----------|
 |1|Samarth ijantkar|01fe21bar052|460|+91 8050329939|
