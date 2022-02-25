@@ -1,4 +1,4 @@
-# Establishing functions
+## 4.1 Establishing functions
 
 |SI NO.|Function as per client|function as per designer|
 |------|----------------------|------------------------|
@@ -8,10 +8,13 @@
 |4|Can machine be used other than client|Only one button is used to complete the task |
 |5|Is machine echo friendly|yes echo friendly|
 |6|can i get varities or design plans| yes design plan are avilable 
+|7|Sense the container|
+|8|Spining the container|
+|9|Stop or end of work of the container|
 
-# Function tree
-![https://i.ibb.co/B3T9x74/functional-tree-croped.png](https://i.ibb.co/B3T9x74/functional-tree-croped.png)#### morphological chart 
-##Morphological chat
+## 4.2 Function tree
+![https://i.ibb.co/B3T9x74/functional-tree-croped.png](https://i.ibb.co/B3T9x74/functional-tree-croped.png)
+## 4.3Morphological chat
 |SI NO.|Sub-functions|Mean 1|Mean 2|Mean 3|Means 4|
 |------|-------------|------|------|------|-------|
 |1|Energy supply| wires ![https://rukminim1.flixcart.com/image/416/416/k45x0nk0/electrical-wire/y/9/d/combo-of-red-10-m-green-10-m-blue-10-m-and-black-10-m-electric-original-imafn3yzwkzkaymt.jpeg?q=70](https://rukminim1.flixcart.com/image/416/416/k45x0nk0/electrical-wire/y/9/d/combo-of-red-10-m-green-10-m-blue-10-m-and-black-10-m-electric-original-imafn3yzwkzkaymt.jpeg?q=70)|led lights ![https://www.electronicshub.org/wp-content/uploads/2021/05/Light-Emitting-Diode-Basics.jpg](https://www.electronicshub.org/wp-content/uploads/2021/05/Light-Emitting-Diode-Basics.jpg)|swtich button ![https://m.media-amazon.com/images/I/51To8r7uXUL._AC_SS450_.jpg](https://m.media-amazon.com/images/I/51To8r7uXUL._AC_SS450_.jpg) |
