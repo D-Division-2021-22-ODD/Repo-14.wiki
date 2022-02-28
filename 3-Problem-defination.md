@@ -27,7 +27,7 @@ As per the user a automated mixer machine for kichen use purpose designed as the
 |-----|---------------------------|-------|
 |1|	Weight of Machine	|It should be easy to carry and transportable|
 |2|	No. of operations|	The machine should work fine for at least 4 to 6 rounds|
-|3	|Cost	Machine should be built with minimum budget|
+|3	|Cost	|Machine should be built with minimum budget|
 |4	|Materials to be used	|Materials used to build must be non toxic and light weight 
 
 ## 3.4 Identifying constraints as per user and designer
