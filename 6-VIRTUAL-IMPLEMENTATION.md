@@ -57,7 +57,8 @@ Circuit diagrams for Dc motor
 |16|Screws,nuts and bolts|
 |17|Switches|1-2|
 |18|DC motor |1|
-|19|
+|19|Breadboard|1|
+|20|Battery|1|
 
 	
 
