@@ -11,6 +11,9 @@ Rods
 Blades
 ![https://s7.gifyu.com/images/blades.png](https://s7.gifyu.com/images/blades.png)
 
+DC motor 
+![https://s7.gifyu.com/images/dc-motor.png](https://s7.gifyu.com/images/dc-motor.png)
+
 Final Model
 ![https://s7.gifyu.com/images/total-complete-model-2.png](https://s7.gifyu.com/images/total-complete-model-2.png)
 
