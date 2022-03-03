@@ -29,6 +29,12 @@ Circuit diagrams for Dc motor
 ![https://s7.gifyu.com/images/WhatsApp-Image-2022-03-03-at-7.54.13-PM.jpg](https://s7.gifyu.com/images/WhatsApp-Image-2022-03-03-at-7.54.13-PM.jpg)
 
 
+# 6.3 flowchart 
+![https://s7.gifyu.com/images/flowchart-01.png](https://s7.gifyu.com/images/flowchart-01.png)
+![https://s7.gifyu.com/images/flowchart2.png](https://s7.gifyu.com/images/flowchart2.png)
+
+
+
 
 # 6.4 bill of material
 |SI no.|Name of the component|Quntity|price|
