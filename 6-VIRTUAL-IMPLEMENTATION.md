@@ -5,6 +5,9 @@ External part
 Upper part
 ![https://s7.gifyu.com/images/upper-part.png](https://s7.gifyu.com/images/upper-part.png)
 
+Container 
+![https://s7.gifyu.com/images/container.jpg](https://s7.gifyu.com/images/container.jpg)
+
 Rods
 ![https://s7.gifyu.com/images/blade-roods.png](https://s7.gifyu.com/images/blade-roods.png)
 
