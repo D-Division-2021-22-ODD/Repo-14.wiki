@@ -59,6 +59,7 @@ Circuit diagrams for Dc motor
 |18|DC motor |1|
 |19|Breadboard|1|
 |20|Battery|1|
+|21|Aurdino Mega 2560 and aurdino cable|1|
 
 	
 
