@@ -12,32 +12,29 @@ Rods
 ![https://s7.gifyu.com/images/blade-roods.png](https://s7.gifyu.com/images/blade-roods.png)
 
 Blades
-![https://s7.gifyu.com/images/blades.png](https://s7.gifyu.com/images/blades.png)
+![https://s7.gifyu.com/images/final-blades.png](https://s7.gifyu.com/images/final-blades.png)
 
 DC motor 
 ![https://s7.gifyu.com/images/dc-motor.png](https://s7.gifyu.com/images/dc-motor.png)
 
 Final Model
-![https://s7.gifyu.com/images/total-complete-model-2.png](https://s7.gifyu.com/images/total-complete-model-2.png)
+![https://s7.gifyu.com/images/colour-final-model.png](https://s7.gifyu.com/images/colour-final-model.png)
 
 
 # 6.2 Circuit diagrams 
-circuit diagram for servo motor 
-![https://s7.gifyu.com/images/WhatsApp-Image-2022-03-03-at-7.54.13-PM-1.jpg](https://s7.gifyu.com/images/WhatsApp-Image-2022-03-03-at-7.54.13-PM-1.jpg)
-
-Circuit diagrams for Dc motor
-![https://s7.gifyu.com/images/WhatsApp-Image-2022-03-03-at-7.54.13-PM.jpg](https://s7.gifyu.com/images/WhatsApp-Image-2022-03-03-at-7.54.13-PM.jpg)
+circuit diagram for model 
+![https://s7.gifyu.com/images/WhatsApp-Image-2022-03-04-at-1.04.07-PM.jpg](https://s7.gifyu.com/images/WhatsApp-Image-2022-03-04-at-1.04.07-PM.jpg) 
 
 
 # 6.3 flowchart 
-![https://s7.gifyu.com/images/flowchart-01.png](https://s7.gifyu.com/images/flowchart-01.png)
-![https://s7.gifyu.com/images/flowchart2.png](https://s7.gifyu.com/images/flowchart2.png)
+![https://s7.gifyu.com/images/updated-flow-chart-1.png](https://s7.gifyu.com/images/updated-flow-chart-1.png)
+![https://s7.gifyu.com/images/updated-flowchart-2.png](https://s7.gifyu.com/images/updated-flowchart-2.png)
 
 
 
 
 # 6.4 bill of material
-|SI no.|Name of the component|Quntity|price|
+|SI no.|Name of the component|Quantity|price|
 |------|---------------------|-------|-----|
 |1|	2 Channel relay module 5V 10A|	1|
 |2|	Breadboard 400 points|	1|
