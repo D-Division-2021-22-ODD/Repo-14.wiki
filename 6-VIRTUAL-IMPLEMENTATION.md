@@ -3,7 +3,7 @@ External part
 ![https://s7.gifyu.com/images/external-part.png](https://s7.gifyu.com/images/external-part.png)
 
 Upper part
-![https://s7.gifyu.com/images/upper-part.png](https://s7.gifyu.com/images/upper-part.png)
+![https://s7.gifyu.com/images/upper-part7223e03beac864b3.png](https://s7.gifyu.com/images/upper-part7223e03beac864b3.png)
 
 Container 
 ![https://s7.gifyu.com/images/container.jpg](https://s7.gifyu.com/images/container.jpg)
@@ -18,12 +18,12 @@ DC motor
 ![https://s7.gifyu.com/images/dc-motor.png](https://s7.gifyu.com/images/dc-motor.png)
 
 Final Model
-![https://s7.gifyu.com/images/colour-final-model.png](https://s7.gifyu.com/images/colour-final-model.png)
+![https://s7.gifyu.com/images/updated-asemebled.png](https://s7.gifyu.com/images/updated-asemebled.png)
 
 
 # 6.2 Circuit diagrams 
 circuit diagram for model 
-![https://s7.gifyu.com/images/WhatsApp-Image-2022-03-04-at-1.04.07-PM.jpg](https://s7.gifyu.com/images/WhatsApp-Image-2022-03-04-at-1.04.07-PM.jpg) 
+![https://s7.gifyu.com/images/WhatsApp-Image-2022-03-08-at-12.24.22-AM-1.jpg](https://s7.gifyu.com/images/WhatsApp-Image-2022-03-08-at-12.24.22-AM-1.jpg)
 
 
 # 6.3 flowchart 
