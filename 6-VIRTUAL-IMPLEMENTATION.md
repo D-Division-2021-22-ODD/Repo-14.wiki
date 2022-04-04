@@ -58,6 +58,29 @@ circuit diagram for model
 |20|Battery|1|
 |21|Aurdino Mega 2560 and aurdino cable|1|
 
+# moter sizing and battery sizing 
+vertical force involved
+w=0.5 kg
+
+F=0.5 * 9.8=4.9N
+
+Radius = 8mm=0.8cm
+Torque=F*r
+
+Torque=4.9*0.8cm
+
+Torque=3.92 kg-cm
+
+##ADAPTER SIZING: Total rotating:
+
+Voltage rating	Current rating
+12V	650mA
+###Applying the factor of safety: *FOS=1.2
+
+Voltage rating	Current rating
+12V	780 mA
+Therefore for our machine we use one adapter. Adapter:12V,1A
+
 	
 
 
